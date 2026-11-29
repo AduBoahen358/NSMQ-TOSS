@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="An independent, sourced history of Toase Senior High School (TOSS) in Ghana's National Science and Maths Quiz." />
+  <meta name="theme-color" content="#07182f" />
+  <title>TOSS on the NSMQ Stage | Toase Senior High School</title>
+  <style>
+    :root {
+      --navy: #07182f;
+      --navy-2: #0d2445;
+      --blue: #1556bd;
+      --blue-2: #2875e4;
+      --gold: #f5bd45;
+      --ink: #14243a;
+      --muted: #66768d;
+      --paper: #f5f7fb;
+      --white: #fff;
+      --line: #e1e7f0;
+      --shadow: 0 18px 50px rgba(8, 27, 55, .11);
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--ink); background: var(--paper); line-height: 1.65; }
+    a { color: inherit; }
+    img { display: block; max-width: 100%; }
+    .skip-link { position: absolute; left: -9999px; top: 10px; z-index: 1000; background: white; padding: .7rem 1rem; border-radius: 8px; }
+    .skip-link:focus { left: 10px; }
+    .topline { height: 5px; background: linear-gradient(90deg, var(--gold) 0 18%, var(--blue-2) 18% 100%); }
+    .site-header { position: sticky; top: 0; z-index: 50; background: rgba(7,24,47,.95); backdrop-filter: blur(14px); color: white; border-bottom: 1px solid rgba(255,255,255,.1); }
+    .nav-wrap { max-width: 1180px; margin: auto; padding: 0 24px; min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 22px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; min-width: 210px; }
+    .brand-mark { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 14px; font-weight: 900; letter-spacing: -.06em; color: var(--navy); background: linear-gradient(145deg, #ffe39b, var(--gold)); box-shadow: 0 5px 20px rgba(245,189,69,.23); }
+    .brand-copy strong { display: block; font-size: .98rem; letter-spacing: .06em; }
+    .brand-copy span { display: block; color: #bdcce1; font-size: .7rem; letter-spacing: .13em; text-transform: uppercase; }
+    .nav-links { display: flex; align-items: center; justify-content: flex-end; gap: 24px; }
+    .nav-links a { color: #dce7f7; text-decoration: none; font-size: .88rem; font-weight: 650; }
+    .nav-links a:hover, .nav-links a:focus { color: var(--gold); }
+    .nav-toggle { display: none; background: transparent; color: white; border: 1px solid rgba(255,255,255,.3); border-radius: 10px; padding: .55rem .8rem; font: inherit; }
+
+    .hero { position: relative; overflow: hidden; color: white; background: radial-gradient(circle at 80% 18%, rgba(40,117,228,.38), transparent 28%), linear-gradient(120deg, #06152b, #0c2b55 64%, #123d75); }
+    .hero::before { content: ""; position: absolute; width: 480px; height: 480px; border: 1px solid rgba(255,255,255,.09); border-radius: 50%; right: -130px; top: -220px; box-shadow: 0 0 0 55px rgba(255,255,255,.025), 0 0 0 110px rgba(255,255,255,.018); }
+    .hero-inner { max-width: 1180px; margin: auto; padding: 76px 24px 86px; display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 55px; position: relative; z-index: 1; }
+    .eyebrow { display: inline-flex; gap: 9px; align-items: center; border: 1px solid rgba(245,189,69,.45); background: rgba(245,189,69,.1); color: #ffdc91; border-radius: 99px; padding: 7px 13px; font-size: .72rem; text-transform: uppercase; letter-spacing: .13em; font-weight: 800; }
+    .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(245,189,69,.15); }
+    h1, h2, h3 { line-height: 1.13; }
+    h1 { font-size: clamp(2.7rem, 5.2vw, 5rem); letter-spacing: -.055em; margin: 22px 0 18px; max-width: 700px; }
+    h1 span { color: var(--gold); }
+    .hero-lead { max-width: 620px; color: #d5e1f2; font-size: 1.07rem; margin: 0 0 28px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-flex; justify-content: center; align-items: center; gap: 9px; border-radius: 12px; padding: 12px 18px; font-size: .9rem; font-weight: 800; text-decoration: none; transition: transform .2s, box-shadow .2s, background .2s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-gold { background: var(--gold); color: var(--navy); box-shadow: 0 9px 24px rgba(245,189,69,.22); }
+    .btn-outline { color: white; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.05); }
+    .hero-photo { position: relative; padding: 12px; background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.2); border-radius: 28px; transform: rotate(1.3deg); box-shadow: 0 24px 60px rgba(0,0,0,.28); }
+    .hero-photo img { width: 100%; height: 350px; object-fit: cover; border-radius: 19px; background: #dce5f1; }
+    .photo-caption { position: absolute; bottom: 27px; left: 27px; right: 27px; padding: 12px 14px; border-radius: 12px; background: rgba(4,17,35,.82); color: white; font-size: .79rem; backdrop-filter: blur(10px); }
+    .photo-caption b { color: var(--gold); }
+
+    .stats-band { max-width: 1100px; margin: -35px auto 0; position: relative; z-index: 3; padding: 0 20px; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4,1fr); background: white; border-radius: 18px; box-shadow: var(--shadow); border: 1px solid #e8edf5; overflow: hidden; }
+    .stat { padding: 23px 20px; text-align: center; border-right: 1px solid var(--line); }
+    .stat:last-child { border: 0; }
+    .stat strong { display: block; color: var(--blue); font-size: 1.85rem; letter-spacing: -.05em; line-height: 1.1; }
+    .stat span { display: block; color: var(--muted); font-size: .75rem; font-weight: 750; text-transform: uppercase; letter-spacing: .09em; margin-top: 7px; }
+
+    .section { max-width: 1180px; margin: auto; padding: 88px 24px; }
+    .section-head { max-width: 720px; margin-bottom: 34px; }
+    .section-label { color: var(--blue); font-size: .73rem; font-weight: 900; text-transform: uppercase; letter-spacing: .15em; }
+    h2 { font-size: clamp(2rem, 3.7vw, 3.15rem); letter-spacing: -.045em; color: var(--navy); margin: 12px 0; }
+    .section-head p { color: var(--muted); margin: 0; font-size: 1.02rem; }
+    .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    .intro-card { background: white; padding: 30px; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+    .intro-card p { color: #4f6076; margin-top: 0; }
+    .intro-card p:last-child { margin-bottom: 0; }
+    .campus-card { min-height: 365px; border-radius: var(--radius); overflow: hidden; position: relative; box-shadow: var(--shadow); background: #d8e2ef; }
+    .campus-card img { width: 100%; height: 365px; object-fit: cover; }
+    .campus-label { position: absolute; bottom: 16px; left: 16px; padding: 10px 14px; background: rgba(7,24,47,.86); color: white; font-size: .8rem; border-radius: 10px; }
+    .notice { border-left: 4px solid var(--gold); padding: 14px 17px; background: #fff8e8; border-radius: 0 12px 12px 0; color: #6f5522; font-size: .88rem; margin-top: 20px; }
+
+    .timeline-section { background: white; border-top: 1px solid #e9edf4; border-bottom: 1px solid #e9edf4; }
+    .timeline { position: relative; max-width: 900px; margin: 0 auto; }
+    .timeline::before { content: ""; position: absolute; left: 101px; top: 8px; bottom: 12px; width: 2px; background: linear-gradient(var(--gold), #bdd0ec 20%, #bdd0ec); }
+    .event { display: grid; grid-template-columns: 78px 1fr; gap: 48px; position: relative; padding: 0 0 34px; }
+    .event:last-child { padding-bottom: 0; }
+    .event-year { text-align: right; padding-top: 20px; color: var(--blue); font-weight: 900; font-size: 1.03rem; }
+    .event-body { position: relative; background: var(--paper); border: 1px solid var(--line); border-radius: 17px; padding: 21px 23px; }
+    .event-body::before { content: ""; position: absolute; left: -34px; top: 24px; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); border: 4px solid white; box-shadow: 0 0 0 2px var(--blue); }
+    .event-tag { color: var(--blue); font-weight: 900; font-size: .69rem; letter-spacing: .12em; text-transform: uppercase; }
+    .event h3 { margin: 8px 0 9px; font-size: 1.22rem; color: var(--navy); }
+    .event p { margin: 0; color: #56677d; }
+    .event .event-foot { margin-top: 11px; font-size: .8rem; color: #7b899c; }
+    .event .event-foot a { color: var(--blue); font-weight: 800; text-decoration: none; }
+
+    .results-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 20px; }
+    .result-card { border-radius: 19px; overflow: hidden; background: white; border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(8,27,55,.06); }
+    .result-top { padding: 21px 23px; background: var(--navy-2); color: white; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .result-top small { display: block; color: #b6c9e3; text-transform: uppercase; letter-spacing: .12em; font-size: .67rem; font-weight: 800; }
+    .result-top h3 { margin: 5px 0 0; font-size: 1.2rem; }
+    .result-badge { background: rgba(245,189,69,.15); color: var(--gold); border: 1px solid rgba(245,189,69,.35); border-radius: 99px; padding: 7px 10px; font-size: .72rem; font-weight: 900; white-space: nowrap; }
+    .score-table { width: 100%; border-collapse: collapse; }
+    .score-table td { padding: 12px 22px; border-bottom: 1px solid #edf0f5; font-size: .9rem; }
+    .score-table tr:last-child td { border-bottom: 0; }
+    .score-table td:last-child { text-align: right; font-weight: 900; color: var(--navy); }
+    .score-table .toss-row { background: #fff8e8; font-weight: 900; }
+    .score-table .toss-row td:last-child { color: #9c6a00; }
+    .result-note { padding: 14px 22px 19px; color: var(--muted); font-size: .8rem; }
+    .record-note { margin-top: 22px; background: #edf4ff; padding: 17px 19px; border-radius: 13px; color: #3d5777; font-size: .88rem; }
+
+    .stage-strip { background: linear-gradient(110deg, var(--navy), #123e7c); color: white; }
+    .stage-inner { max-width: 1180px; padding: 76px 24px; margin: auto; }
+    .stage-inner h2 { color: white; }
+    .stage-inner .section-head p { color: #c6d4e8; }
+    .stage-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; }
+    .stage { border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.07); border-radius: 16px; padding: 20px; }
+    .stage .num { display: inline-grid; place-items: center; width: 36px; height: 36px; background: var(--gold); color: var(--navy); border-radius: 11px; font-weight: 950; }
+    .stage h3 { color: white; margin: 16px 0 8px; font-size: 1.05rem; }
+    .stage p { color: #c5d3e7; font-size: .86rem; margin: 0; }
+
+    .gallery-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 18px; }
+    .gallery-main, .gallery-side figure { margin: 0; border-radius: 18px; overflow: hidden; background: #dde6f1; box-shadow: var(--shadow); }
+    .gallery-main img { width: 100%; height: 430px; object-fit: cover; }
+    .gallery-side { display: grid; grid-template-rows: 1fr 1fr; gap: 18px; }
+    .gallery-side img { width: 100%; height: 206px; object-fit: cover; }
+    figcaption { padding: 11px 14px; background: white; color: #5b6b80; font-size: .77rem; }
+    .gallery-source { color: var(--blue); text-decoration: none; font-weight: 800; }
+
+    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    details { background: white; border: 1px solid var(--line); border-radius: 14px; padding: 17px 19px; }
+    summary { cursor: pointer; color: var(--navy); font-weight: 850; }
+    details p { color: var(--muted); margin-bottom: 0; font-size: .9rem; }
+
+    .sources-section { background: #edf2f8; }
+    .source-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; counter-reset: sources; }
+    .source-item { background: white; border: 1px solid #e0e7f0; border-radius: 13px; padding: 15px 17px; display: flex; gap: 13px; align-items: flex-start; }
+    .source-number { flex: 0 0 27px; height: 27px; display: grid; place-items: center; border-radius: 8px; background: #e8f0ff; color: var(--blue); font-size: .76rem; font-weight: 900; }
+    .source-item a { color: var(--navy); text-decoration: none; font-weight: 850; font-size: .88rem; }
+    .source-item a:hover { color: var(--blue); text-decoration: underline; }
+    .source-item p { color: var(--muted); font-size: .76rem; margin: 4px 0 0; }
+    .disclaimer { margin-top: 22px; padding: 17px 19px; border-radius: 13px; background: #fff; border: 1px solid var(--line); color: #627188; font-size: .83rem; }
+
+    .footer { background: #041124; color: #c4d0e0; }
+    .footer-inner { max-width: 1180px; margin: auto; padding: 36px 24px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .footer strong { color: white; }
+    .footer p { margin: 5px 0 0; font-size: .82rem; }
+    .back-top { color: var(--gold); text-decoration: none; font-weight: 850; font-size: .85rem; }
+    .fineprint { border-top: 1px solid rgba(255,255,255,.1); padding: 13px 24px; text-align: center; color: #8090a6; font-size: .72rem; }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 900px) {
+      .nav-links { gap: 14px; }
+      .nav-links a { font-size: .8rem; }
+      .hero-inner { gap: 30px; }
+      .hero-photo img { height: 300px; }
+      .stage-grid { grid-template-columns: repeat(2,1fr); }
+    }
+    @media (max-width: 700px) {
+      .nav-wrap { min-height: 68px; }
+      .nav-toggle { display: block; }
+      .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; background: #07182f; padding: 15px 24px 22px; flex-direction: column; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.15); }
+      .nav-links.open { display: flex; }
+      .nav-links a { font-size: .95rem; }
+      .hero-inner { grid-template-columns: 1fr; padding-top: 55px; gap: 34px; }
+      .hero-photo { max-width: 560px; transform: none; }
+      .hero-photo img { height: 280px; }
+      .stats-band { margin-top: -18px; }
+      .stats-grid { grid-template-columns: repeat(2,1fr); }
+      .stat:nth-child(2) { border-right: 0; }
+      .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .section { padding: 66px 20px; }
+      .intro-grid, .results-grid, .gallery-grid, .faq-grid, .source-list { grid-template-columns: 1fr; }
+      .campus-card, .campus-card img { min-height: 260px; height: 260px; }
+      .timeline::before { left: 61px; }
+      .event { grid-template-columns: 42px 1fr; gap: 34px; }
+      .event-year { font-size: .85rem; }
+      .event-body { padding: 18px; }
+      .event-body::before { left: -27px; }
+      .stage-inner { padding: 64px 20px; }
+      .gallery-main img { height: 280px; }
+      .gallery-side { grid-template-rows: auto auto; }
+      .gallery-side img { height: 240px; }
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 420px) {
+      .brand { min-width: 0; }
+      .brand-copy strong { font-size: .85rem; }
+      .brand-copy span { font-size: .62rem; }
+      .hero-inner { padding-left: 18px; padding-right: 18px; }
+      .stage-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="topline"></div>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="TOSS on the NSMQ Stage home">
+        <span class="brand-mark">TOSS</span>
+        <span class="brand-copy"><strong>TOASE SHS</strong><span>NSMQ history & memories</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu ☰</button>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#story">The School</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#records">Results</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#sources">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">A TOSS story • Ashanti Region</div>
+          <h1>Toase SHS on the <span>NSMQ stage.</span></h1>
+          <p class="hero-lead">A celebration of the students, contests and memorable moments that have carried Toase Senior High School into Ghana’s National Science & Maths Quiz.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#timeline">Explore the journey <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline" href="#records">View contest records</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="https://pbs.twimg.com/media/Fe4YgPvWAAMzxeK.jpg" alt="Two Toase Senior High School contestants at the NSMQ 2022 podium" fetchpriority="high" />
+          <div class="photo-caption"><b>NSMQ 2022</b> · Toase contestants at the quiz podium. Photo: NSMQ Ghana.</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats-band" aria-label="Toase SHS at a glance">
+      <div class="stats-grid">
+        <div class="stat"><strong>1971</strong><span>School established</span></div>
+        <div class="stat"><strong>41</strong><span>Points · 2022 qualifier win</span></div>
+        <div class="stat"><strong>28–27</strong><span>2022 one-point victory</span></div>
+        <div class="stat"><strong>2019–26</strong><span>Documented NSMQ years</span></div>
+      </div>
+    </div>
+
+    <section class="section" id="story">
+      <div class="intro-grid">
+        <div class="reveal">
+          <div class="section-label">The school behind the name</div>
+          <h2>Progress lies in hard work.</h2>
+          <p style="color:var(--muted);font-size:1.02rem">Toase Senior High School, widely known as TOSS, is a mixed day-and-boarding school in Toase in the Ashanti Region of Ghana. The Ghana Education Service’s 2020 Senior High Schools Annual Digest records the school as established in 1971, along the Abuakwa–Bibiani road near Nkawie Government Hospital.</p>
+          <div class="notice">This website focuses on TOSS’s documented NSMQ journey. It is an independent historical feature, not an official publication of the school, Primetime Limited or the NSMQ organisers.</div>
+        </div>
+        <div class="campus-card reveal">
+          <img src="https://www.zaatu.com/wp-content/uploads/2022/10/ZAATU-Web-Art1745-1750.jpg" alt="Toase Senior High School campus buildings" loading="lazy" />
+          <div class="campus-label">Toase Senior High School · Toase, Ashanti Region</div>
+        </div>
+      </div>
+      <div class="intro-card reveal" style="margin-top:28px">
+        <p><strong>A broad academic foundation:</strong> The GES Annual Digest lists Agriculture, General Arts, Business, General Science, Home Economics and Visual Arts among the programmes offered by the school. That mix of learning pathways helps explain why the NSMQ provides an exciting platform for students interested in scientific thinking, problem-solving and teamwork.</p>
+        <p><strong>The TOSS spirit:</strong> The NSMQ record is more than a list of scores. It captures preparation, teamwork, quick reasoning and the pride of representing the school before a national audience.</p>
+      </div>
+    </section>
+
+    <section class="timeline-section" id="timeline">
+      <div class="section">
+        <div class="section-head reveal">
+          <div class="section-label">The journey through the years</div>
+          <h2>Milestones in TOSS’s NSMQ story.</h2>
+          <p>The timeline below separates confirmed scores and fixtures from items where a final result was not available in the sources consulted.</p>
+        </div>
+        <div class="timeline">
+          <article class="event reveal">
+            <div class="event-year">2019</div>
+            <div class="event-body">
+              <div class="event-tag">Ashanti qualification & national preliminaries</div>
+              <h3>Toase earns a place in the 2019 national contest.</h3>
+              <p>On 15 March 2019, MyJoyOnline reported that Toase picked up an Ashanti Region qualification slot with 34 points. In a preliminary contest reported on 18 June, Toase faced Kumasi High School and Navrongo SHS. Kumasi High won with 40 points; the report placed Toase 16 points behind the winner.</p>
+              <div class="event-foot">Sources: <a href="https://www.myjoyonline.com/ti-amass-fomena-toase-shs-pick-up-final-slots-for-ashanti/" target="_blank" rel="noopener">2019 qualifier report</a> · <a href="https://www.myjoyonline.com/nsmq2019-kuhis-wins-first-contest-butae%C2%A6/" target="_blank" rel="noopener">2019 preliminary contest</a></div>
+            </div>
+          </article>
+          <article class="event reveal">
+            <div class="event-year">2022</div>
+            <div class="event-body">
+              <div class="event-tag">Ashanti regional qualifiers · 16 May</div>
+              <h3>A commanding 41-point qualification victory.</h3>
+              <p>Toase topped its five-school contest with 41 points, ahead of Islamic SHS, Kumasi (28), Jachie Pramso SHS (21), Ejisu SHTS (20) and Konadu Yiadom Catholic SHS (4). The result secured Toase a place in the 2022 National Championship.</p>
+              <div class="event-foot">Source: <a href="https://coverghana.com.gh/nsmq-2022-ashanti-regional-qualifiers-results/" target="_blank" rel="noopener">2022 Ashanti qualifier results</a></div>
+            </div>
+          </article>
+          <article class="event reveal">
+            <div class="event-year">2022</div>
+            <div class="event-body">
+              <div class="event-tag">National preliminaries · 12 October</div>
+              <h3>The one-point contest that caught attention.</h3>
+              <p>Toase beat Labone SHS 28–27, with OLA Girls’ SHS, Kenyasi on 16 points. That narrow win sent Toase into the one-eighth stage and became one of the standout moments in the school’s documented NSMQ story.</p>
+              <div class="event-foot">Sources: <a href="https://www.myjoyonline.com/nsmq2022-here-are-the-schools-that-qualified-on-day-3-of-prelims/" target="_blank" rel="noopener">MyJoyOnline report</a> · <a href="https://icreategh.com/nsmq-2022-road-to-the-final/" target="_blank" rel="noopener">2022 contest results archive</a></div>
+            </div>
+          </article>
+          <article class="event reveal">
+            <div class="event-year">2022</div>
+            <div class="event-body">
+              <div class="event-tag">One-eighth stage</div>
+              <h3>Toase meets Chemu SHS and Osei Tutu SHS.</h3>
+              <p>The one-eighth fixture paired Toase with Chemu SHS and Osei Tutu SHS. Toase did not appear among the quarter-finalists in the 2022 progression record, so its campaign ended before the quarter-final stage. The archive consulted does not provide the contest’s final score.</p>
+              <div class="event-foot">Sources: <a href="https://www.nsmq.com.gh/post/nsmq2022-a-preview-of-contests-in-the-one-eighth-stage" target="_blank" rel="noopener">Official NSMQ fixture preview</a> · <a href="https://storeroom.kaditay.com/nsmq/2022/" target="_blank" rel="noopener">Independent 2022 bracket archive</a></div>
+            </div>
+          </article>
+          <article class="event reveal">
+            <div class="event-year">2024</div>
+            <div class="event-body">
+              <div class="event-tag">Ashanti regional qualifiers · 4 July</div>
+              <h3>Toase appears in the regional fixture list.</h3>
+              <p>The published Ashanti Region schedule listed Toase in Contest 14 alongside Konongo Odumase SHS, Apagya SHS and Sekyedumase SHS. A final score or verified progression result for this contest was not located while preparing this page, so no outcome is claimed here.</p>
+              <div class="event-foot">Source: <a href="https://geshub.org/nsmq-2024-regional-qualifiers-contest-schedule-time-date-ashanti-region/" target="_blank" rel="noopener">2024 Ashanti qualifier schedule</a></div>
+            </div>
+          </article>
+          <article class="event reveal">
+            <div class="event-year">2026</div>
+            <div class="event-body">
+              <div class="event-tag">Ashanti regional qualifiers</div>
+              <h3>Another competitive campaign, with more than one close contest.</h3>
+              <p>EducationGhana reported Toase in third place with 31 points in one contest and 33 points in another. MyJoyOnline also reported the 33-point finish behind St. Hubert Seminary SHS (56) and Afua Kobi Ampem Girls’ SHS (50), and said Toase was due to join Ejisu SHTS in a further qualification contest. The final outcome of that later contest is not confirmed in the sources used here.</p>
+              <div class="event-foot">Sources: <a href="https://educateghana.com/nsmq-2026-ashanti-regional-qualifiers-results-qualified-schools-scores-and-highlights/" target="_blank" rel="noopener">2026 Ashanti results</a> · <a href="https://www.myjoyonline.com/nsmq-2026-st-huberts-seminary-shs-completes-comeback-against-afua-kobi-to-book-national-championship-place/" target="_blank" rel="noopener">MyJoyOnline, 26 July 2026</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="records">
+      <div class="section-head reveal">
+        <div class="section-label">Scoreboard & notable contests</div>
+        <h2>The numbers behind the memories.</h2>
+        <p>Selected published results that help tell TOSS’s story. These are not a complete season-by-season database.</p>
+      </div>
+      <div class="results-grid">
+        <article class="result-card reveal">
+          <div class="result-top"><div><small>16 May 2022 · Ashanti qualifier</small><h3>Toase wins Contest 1</h3></div><span class="result-badge">Qualified</span></div>
+          <table class="score-table" aria-label="2022 Ashanti qualifier scores"><tbody>
+            <tr class="toss-row"><td>Toase SHS</td><td>41</td></tr>
+            <tr><td>Islamic SHS, Kumasi</td><td>28</td></tr>
+            <tr><td>Jachie Pramso SHS</td><td>21</td></tr>
+            <tr><td>Ejisu SHTS</td><td>20</td></tr>
+            <tr><td>Konadu Yiadom Catholic SHS</td><td>04</td></tr>
+          </tbody></table>
+          <div class="result-note">Toase topped the contest and secured its national championship place.</div>
+        </article>
+        <article class="result-card reveal">
+          <div class="result-top"><div><small>12 October 2022 · National prelim</small><h3>A one-point win</h3></div><span class="result-badge">28–27</span></div>
+          <table class="score-table" aria-label="2022 national preliminary scores"><tbody>
+            <tr class="toss-row"><td>Toase SHS</td><td>28</td></tr>
+            <tr><td>Labone SHS</td><td>27</td></tr>
+            <tr><td>OLA Girls’ SHS, Kenyasi</td><td>16</td></tr>
+          </tbody></table>
+          <div class="result-note">The narrow victory put Toase through to the one-eighth stage.</div>
+        </article>
+        <article class="result-card reveal">
+          <div class="result-top"><div><small>15 March 2019 · Ashanti qualifier</small><h3>2019 qualification slot</h3></div><span class="result-badge">34 points</span></div>
+          <div style="padding:22px 23px;color:#586980">MyJoyOnline reported that Toase secured one of the final Ashanti qualification slots with 34 points in its contest. The report documents an important early milestone in the available record.</div>
+        </article>
+        <article class="result-card reveal">
+          <div class="result-top"><div><small>July 2026 · Ashanti qualifiers</small><h3>Close margins in 2026</h3></div><span class="result-badge">31 & 33</span></div>
+          <div style="padding:22px 23px;color:#586980">Published coverage records Toase on 31 points in one contest and 33 points in another. Both results placed the school third in their respective contests. See the linked reports for the surrounding qualification context.</div>
+        </article>
+      </div>
+      <div class="record-note"><strong>Reading the archive:</strong> The 2019 preliminary report says Kumasi High finished with 40 points, 16 more than Toase. That implies 24 points for Toase in that particular contest. Where the source material does not give a reliable final score, this page deliberately leaves the score blank rather than guessing.</div>
+    </section>
+
+    <section class="stage-strip" aria-label="About the NSMQ competition">
+      <div class="stage-inner">
+        <div class="section-head reveal">
+          <div class="section-label" style="color:var(--gold)">Understanding the competition</div>
+          <h2>What the NSMQ journey demands.</h2>
+          <p>The National Science & Maths Quiz brings senior high schools together to test knowledge, speed, accuracy and teamwork across science and mathematics.</p>
+        </div>
+        <div class="stage-grid">
+          <article class="stage reveal"><span class="num">01</span><h3>Preparation</h3><p>Teams revise concepts, practise calculations and build confidence in answering under time pressure.</p></article>
+          <article class="stage reveal"><span class="num">02</span><h3>Qualifiers</h3><p>Schools compete in regional contests to earn places in the national championship.</p></article>
+          <article class="stage reveal"><span class="num">03</span><h3>National rounds</h3><p>Qualified schools progress through stages such as preliminaries, one-eighths and quarter-finals.</p></article>
+          <article class="stage reveal"><span class="num">04</span><h3>Team spirit</h3><p>Contestants, teachers, old students and supporters all contribute to the school’s campaign.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="section-head reveal">
+        <div class="section-label">Faces & places</div>
+        <h2>A glimpse of the TOSS story.</h2>
+        <p>Photographs are credited to the organisations or sites where they were published. They are included as visual references, not as images owned by this website.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-main reveal">
+          <img src="https://pbs.twimg.com/media/Fe4YgPvWAAMzxeK.jpg" alt="Toase SHS contestants at the 2022 National Science and Maths Quiz podium" loading="lazy" />
+          <figcaption>Toase SHS contestants at the NSMQ podium in 2022. <a class="gallery-source" href="https://x.com/nsmqghana/status/1580227955988447233" target="_blank" rel="noopener">Photo credit: NSMQ Ghana</a>.</figcaption>
+        </figure>
+        <div class="gallery-side">
+          <figure class="reveal">
+            <img src="https://static.wixstatic.com/media/ea8f28_d6477bd8ff2a40569e60b62e5527bab1~mv2.jpg/v1/fill/w_640%2Ch_746%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/ea8f28_d6477bd8ff2a40569e60b62e5527bab1~mv2.jpg" alt="TOSS monument showing two students reading together" loading="lazy" />
+            <figcaption>The TOSS monument. <a class="gallery-source" href="https://www.toaseshsalumni.org/" target="_blank" rel="noopener">Photo source: Toase SHS Alumni</a>.</figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="https://www.zaatu.com/wp-content/uploads/2022/10/ZAATU-Web-Art1745-1750.jpg" alt="Buildings at Toase Senior High School" loading="lazy" />
+            <figcaption>Toase Senior High School campus. <a class="gallery-source" href="https://www.zaatu.com/listing/toase-senior-high/" target="_blank" rel="noopener">Photo source: Zaatu</a>.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:20px">
+      <div class="section-head reveal">
+        <div class="section-label">Quick questions</div>
+        <h2>About TOSS and the quiz.</h2>
+      </div>
+      <div class="faq-grid">
+        <details class="reveal"><summary>What does TOSS stand for?</summary><p>TOSS is a commonly used short form for Toase Senior High School.</p></details>
+        <details class="reveal"><summary>When was Toase SHS established?</summary><p>The Ghana Education Service’s 2020 Senior High Schools Annual Digest records 1971 as the school’s year of establishment.</p></details>
+        <details class="reveal"><summary>What is Toase’s best-documented NSMQ moment here?</summary><p>One standout moment is the 2022 preliminary contest, when Toase edged Labone SHS 28–27 to advance to the one-eighth stage.</p></details>
+        <details class="reveal"><summary>Does this page contain every TOSS NSMQ appearance?</summary><p>No. It is a sourced starting archive based on records located during preparation. It distinguishes confirmed outcomes from years or contests where the final result still needs verification.</p></details>
+      </div>
+    </section>
+
+    <section class="sources-section" id="sources">
+      <div class="section">
+        <div class="section-head reveal">
+          <div class="section-label">References & transparency</div>
+          <h2>Follow the original records.</h2>
+          <p>Use these links to check the underlying school information, fixtures and contest reports. The page should be updated when additional verified records become available.</p>
+        </div>
+        <div class="source-list">
+          <div class="source-item reveal"><span class="source-number">01</span><div><a href="https://ges.gov.gh/wp-content/uploads/2021/02/Annual-Digest-2020-ecopy.pdf" target="_blank" rel="noopener">Ghana Education Service — Annual Digest 2020</a><p>School establishment year, location, status and programmes.</p></div></div>
+          <div class="source-item reveal"><span class="source-number">02</span><div><a href="https://www.myjoyonline.com/ti-amass-fomena-toase-shs-pick-up-final-slots-for-ashanti/" target="_blank" rel="noopener">MyJoyOnline — Toase picks up Ashanti slot (2019)</a><p>2019 regional qualification report and 34-point result.</p></div></div>
+          <div class="source-item reveal"><span class="source-number">03</span><div><a href="https://www.myjoyonline.com/nsmq2019-kuhis-wins-first-contest-butae%C2%A6/" target="_blank" rel="noopener">MyJoyOnline — NSMQ 2019 preliminary contest</a><p>Kumasi High, Navrongo and Toase contest report.</p></div></div>
+          <div class="source-item reveal"><span class="source-number">04</span><div><a href="https://coverghana.com.gh/nsmq-2022-ashanti-regional-qualifiers-results/" target="_blank" rel="noopener">CoverGhana — 2022 Ashanti regional results</a><p>Toase’s 41-point regional qualifier victory.</p></div></div>
+          <div class="source-item reveal"><span class="source-number">05</span><div><a href="https://www.myjoyonline.com/nsmq2022-here-are-the-schools-that-qualified-on-day-3-of-prelims/" target="_blank" rel="noopener">MyJoyOnline — 2022 preliminary results</a><p>Toase’s 28–27 win over Labone and qualification to one-eighth.</p></div></div>
+          <div class="source-item reveal"><span class="source-number">06</span><div><a href="https://www.nsmq.com.gh/post/nsmq2022-a-preview-of-contests-in-the-one-eighth-stage" target="_blank" rel="noopener">NSMQ Ghana — 2022 one-eighth preview</a><p>Official fixture pairing Toase with Chemu and Osei Tutu.</p></div></div>
+          <div class="source-item reveal"><span class="source-number">07</span><div><a href="https://geshub.org/nsmq-2024-regional-qualifiers-contest-schedule-time-date-ashanti-region/" target="_blank" rel="noopener">GESHub — 2024 Ashanti qualifier schedule</a><p>Toase’s listed 2024 regional fixture.</p></div></div>
+          <div class="source-item reveal"><span class="source-number">08</span><div><a href="https://educateghana.com/nsmq-2026-ashanti-regional-qualifiers-results-qualified-schools-scores-and-highlights/" target="_blank" rel="noopener">EducationGhana — 2026 Ashanti qualifier results</a><p>Published 31-point and 33-point contest results.</p></div></div>
+          <div class="source-item reveal"><span class="source-number">09</span><div><a href="https://www.myjoyonline.com/nsmq-2026-st-huberts-seminary-shs-completes-comeback-against-afua-kobi-to-book-national-championship-place/" target="_blank" rel="noopener">MyJoyOnline — 2026 Ashanti qualifier report</a><p>33-point result and report of a further qualification opportunity.</p></div></div>
+          <div class="source-item reveal"><span class="source-number">10</span><div><a href="https://storeroom.kaditay.com/nsmq/2022/" target="_blank" rel="noopener">The Store Room — NSMQ 2022 bracket archive</a><p>Independent reconstruction of the 2022 stage progression; notes that some scores are not captured.</p></div></div>
+        </div>
+        <div class="disclaimer">Editorial note: This is an independent tribute and research page. It is not endorsed by Toase Senior High School, the Ghana Education Service, Primetime Limited or NSMQ Ghana. Contest images remain the property of their respective rights holders. For official or commercial publication, confirm image permissions and ask the school or NSMQ organisers to review historical details. Please send corrections and additional contest records before treating this as a complete archive.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div><strong>TOSS on the NSMQ Stage</strong><p>Celebrating Toase Senior High School’s journey in science and mathematics.</p></div>
+      <a class="back-top" href="#home">Back to top ↑</a>
+    </div>
+    <div class="fineprint">Independent educational feature · Built for the Toase SHS community · Last content review: 29 November 2026</div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
